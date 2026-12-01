@@ -25,7 +25,7 @@ while(isO('%')){i++;const x=a;a=A(()=>{const y=N(x());return I(y)?y:y/100;});}
 while(T[i]&&P[T[i][1]]>=m){const o=T[i++][1],l=a,r=pe(P[o]+1);a=A(()=>bn(o,l(),r()));}
 return a;};
 const root=pe(0);return root.r=refs,root;};
-for(const line of text.split('\n')){if(!line)continue;const tb=line.indexOf('\t'),ct=line.slice(tb+1),f=ct[0]==='=';const cell={c:line.charCodeAt(0)-64,r:+line.slice(1,tb),s:line.slice(0,tb),f,v:f?void 0:ct[0]==="'"?ct.slice(1):ct==='TRUE'?true:ct==='FALSE'?false:/^-?\d+(\.\d+)?$/.test(ct)?+ct:ct,t:f?ps(ct.slice(1)):null};at[cell.r*32+cell.c]=cell;f&&fs.push(cell);}
+for(const line of text.split('\n')){if(!line)continue;const ix=line.indexOf('\t'),ct=line.slice(ix+1),f=ct[0]==='=';const cell={c:line.charCodeAt(0)-64,r:+line.slice(1,ix),s:line.slice(0,ix),f,v:f?void 0:ct[0]==="'"?ct.slice(1):ct==='TRUE'?true:ct==='FALSE'?false:/^-?\d+(\.\d+)?$/.test(ct)?+ct:ct,t:f?ps(ct.slice(1)):null};at[cell.r*32+cell.c]=cell;f&&fs.push(cell);}
 const dp=new Map();
 for(const f of fs){const out=[];for(const q of f.t.r)for(const g of fs)if(g.c>=q[1]&&g.c<=q[3]&&g.r>=q[2]&&g.r<=q[4])out.push(g);dp.set(f,out);}
 const cc=new Set();
